@@ -1,0 +1,284 @@
+.add-marks-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px 0;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.add-marks-container h2 {
+  margin: 0 0 25px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.course-filter,
+.student-selection {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.course-filter label,
+.student-selection label {
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.course-filter select,
+.student-selection select {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  color: #333;
+  cursor: pointer;
+}
+
+.student-info {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  backdrop-filter: blur(10px);
+}
+
+.student-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.student-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.add-marks-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  margin: 20px 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: white;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.form-group input:disabled {
+  background: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.error-message {
+  background: rgba(255, 68, 68, 0.9);
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin: 15px 0;
+  font-size: 14px;
+  border-left: 4px solid #ff4444;
+}
+
+.success-message {
+  background: rgba(76, 175, 80, 0.9);
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin: 15px 0;
+  font-size: 14px;
+  border-left: 4px solid #4caf50;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.marks-list {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.marks-list h4 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.marks-table thead {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.marks-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.marks-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}
+
+.marks-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.grade {
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.grade-A {
+  background: rgba(76, 175, 80, 0.8);
+  color: white;
+}
+
+.grade-Aplus {
+  background: rgba(56, 142, 60, 0.8);
+  color: white;
+}
+
+.grade-B {
+  background: rgba(255, 193, 7, 0.8);
+  color: white;
+}
+
+.grade-C {
+  background: rgba(255, 152, 0, 0.8);
+  color: white;
+}
+
+.grade-D {
+  background: rgba(244, 67, 54, 0.8);
+  color: white;
+}
+
+.grade-F {
+  background: rgba(211, 47, 47, 0.8);
+  color: white;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.edit-btn {
+  background: rgba(33, 150, 243, 0.8);
+  color: white;
+}
+
+.edit-btn:hover {
+  transform: scale(1.1);
+  background: rgba(33, 150, 243, 1);
+}
+
+.delete-btn {
+  background: rgba(244, 67, 54, 0.8);
+  color: white;
+}
+
+.delete-btn:hover {
+  transform: scale(1.1);
+  background: rgba(244, 67, 54, 1);
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .course-filter,
+  .student-selection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .marks-table {
+    font-size: 12px;
+  }
+
+  .marks-table th,
+  .marks-table td {
+    padding: 8px;
+  }
+}
